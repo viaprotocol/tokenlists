@@ -1,0 +1,63 @@
+[
+  {
+    "symbol": "ET10",
+    "name": "EventTrader 10 Index",
+    "address": "0x0EbCc78E657b714c1821a1Be0Ad1067100f309f7",
+    "decimals": 18,
+    "chainId": 8453,
+    "logoURI": "https://cymetica.com/static/images/et10-logo.png",
+    "listedIn": [
+      "eventtrader"
+    ]
+  },
+  {
+    "symbol": "USDC",
+    "name": "USD Coin",
+    "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "decimals": 6,
+    "chainId": 8453,
+    "logoURI": "https://assets.coingecko.com/coins/images/6319/thumb/USD_Coin_icon.png",
+    "coingeckoId": "usd-coin",
+    "listedIn": [
+      "coingecko",
+      "1inch"
+    ]
+  },
+  {
+    "symbol": "WETH",
+    "name": "Wrapped Ether",
+    "address": "0x4200000000000000000000000000000000000006",
+    "decimals": 18,
+    "chainId": 8453,
+    "logoURI": "https://assets.coingecko.com/coins/images/2518/thumb/weth.png",
+    "coingeckoId": "weth",
+    "listedIn": [
+      "coingecko",
+      "1inch"
+    ]
+  },
+  {
+    "symbol": "cbETH",
+    "name": "Coinbase Wrapped Staked ETH",
+    "address": "0x2Ae3F1Ec7F1F5012CFEab0185bfc7aa3cf0DEc22",
+    "decimals": 18,
+    "chainId": 8453,
+    "logoURI": "https://assets.coingecko.com/coins/images/27008/thumb/cbeth.png",
+    "coingeckoId": "coinbase-wrapped-staked-eth",
+    "listedIn": [
+      "coingecko"
+    ]
+  },
+  {
+    "symbol": "DAI",
+    "name": "Dai Stablecoin",
+    "address": "0x50c5725949A6F0c72E6C4a641F24049A917DB0Cb",
+    "decimals": 18,
+    "chainId": 8453,
+    "logoURI": "https://assets.coingecko.com/coins/images/9956/thumb/Badge_Dai.png",
+    "coingeckoId": "dai",
+    "listedIn": [
+      "coingecko"
+    ]
+  }
+]
